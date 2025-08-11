@@ -1,0 +1,13 @@
+/target/
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+*.log
+*.jar
+*.war
+*.zip
+*.rar
+src/main/resources/application-local.properties
+.env
